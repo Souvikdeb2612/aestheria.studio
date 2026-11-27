@@ -4,7 +4,7 @@ Use this checklist to replace placeholders with real business data.
 
 ## Aestheria Studio site
 
-- WhatsApp number: set to `+91 91014 41331` / `https://wa.me/919101441331`.
+- WhatsApp number: set to `+91 91014 41332` / `https://wa.me/919101441332`.
 - Email: set to `aestheria.93@gmail.com`.
 - Pricing: current packages and starting prices are launch assumptions; INR pricing is intentionally India-friendly and lower than direct USD conversion.
 - Trust stats: `6+ design concepts created`, `5–10d average delivery time`, `$49+ global / ₹799+ India-friendly starting price`.
